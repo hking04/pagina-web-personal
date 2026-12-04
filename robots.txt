@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hking04.github.io/pagina-web-personal/sitemap.xml

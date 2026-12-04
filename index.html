@@ -1,50 +1,647 @@
-    <!DOCTYPE html>
-    <html lang="es">
-    <head>
-        <title> Perfil como aprendiz SENA</title>
-        <link rel="stylesheet" href="estilos.css">
-    </head>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <body>
+    <title>Juan Camilo Muñoz — Desarrollador de Software en Formación</title>
+    <meta name="description" content="Portafolio profesional de Juan Camilo Muñoz, aprendiz SENA en Análisis y Desarrollo de Software (ADSO). Proyectos en Python, Flask, PostgreSQL y desarrollo web.">
+    <meta name="author" content="Juan Camilo Muñoz">
+    <meta name="theme-color" content="#0a0a0b">
+    <meta name="color-scheme" content="dark">
+    <link rel="canonical" href="https://hking04.github.io/pagina-web-personal/">
 
-        <h1>Juan Camilo Muñoz M.</h1>
+    <!-- Open Graph / redes sociales -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Juan Camilo Muñoz">
+    <meta property="og:title" content="Juan Camilo Muñoz — Desarrollador de Software en Formación">
+    <meta property="og:description" content="Portafolio profesional de Juan Camilo Muñoz, aprendiz SENA en Análisis y Desarrollo de Software (ADSO). Proyectos en Python, Flask, PostgreSQL y desarrollo web.">
+    <meta property="og:url" content="https://hking04.github.io/pagina-web-personal/">
+    <meta property="og:image" content="https://hking04.github.io/pagina-web-personal/imagenes/og-cover.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Portada del portafolio de Juan Camilo Muñoz">
 
-        <br>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Juan Camilo Muñoz — Desarrollador de Software en Formación">
+    <meta name="twitter:description" content="Portafolio profesional de Juan Camilo Muñoz, aprendiz SENA en Análisis y Desarrollo de Software (ADSO).">
+    <meta name="twitter:image" content="https://hking04.github.io/pagina-web-personal/imagenes/og-cover.png">
+    <meta name="twitter:image:alt" content="Portada del portafolio de Juan Camilo Muñoz">
 
-        <img src= "imagenes/camilo.png" alt="camilo">
+    <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="imagenes/apple-touch-icon.png">
 
-        <h3>Mi rol tecnológico:</h3>
-        <p>
-            Un tecnólogo capaz de <strong>resolver problemas</strong> y crear soluciones en cuanto a software,
-            obteniendo una formación continua donde adquiere <strong>conocimientos y habilidades</strong>.
-        </p>
+    <!-- Imagen principal: se precarga la versión WebP para mejorar el LCP. -->
+    <link
+        rel="preload"
+        as="image"
+        href="imagenes/camilo-420.webp"
+        imagesrcset="imagenes/camilo-420.webp 420w, imagenes/camilo-630.webp 630w, imagenes/camilo-840.webp 840w"
+        imagesizes="(max-width: 980px) 78vw, 420px"
+        fetchpriority="high"
+    >
 
-        <h3>Misión de aprendizaje:</h3>
-        <p>
-            Adquirir todo conocimiento posible dentro del tiempo de formación,
-            cumplir satisfactoriamente con las capacidades de crear soluciones
-            y resolver tareas de desarrollo de software.
-        </p>
+    <!-- Tipografías: Fraunces (títulos), Manrope (texto). Las etiquetas usan mono del sistema. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        <h2>Habilidades de operador:</h2>
+    <link rel="stylesheet" href="estilos.css">
 
-        <h3>Herramientas de entorno:</h3>
-        <ul>
-            <li>Apoyo por parte del instructor</li>
-            <li>Apoyo por parte de amigos</li>
-            <li>Computadores aptos para su uso</li>
-            <li>Disposición de internet</li>
-        </ul>
+    <!-- Marca que JavaScript está disponible: sin JS, todo el contenido permanece visible. -->
+    <script>document.documentElement.classList.add("js");</script>
 
-        <h3>Lenguajes a aprender:</h3>
-        <ol>
-            <li>HTML</li>
-            <li>Java</li>
-            <li>Python</li>
-        </ol>
+    <noscript>
+        <style>
+            @media (max-width: 900px) {
+                .site-header { position: static; height: auto; }
+                .header-inner { flex-wrap: wrap; padding-block: 14px; }
+                .site-nav { position: static; width: 100%; opacity: 1; visibility: visible; transform: none; flex-direction: row; flex-wrap: wrap; background: none; border: 0; padding: 10px 0 0; pointer-events: auto; }
+                .nav-toggle { display: none; }
+            }
+        </style>
+    </noscript>
 
-        <a href="https://www.sena.edu.co" target="_blank">Sitio oficial del Sena
-        </a>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+            "@type": "Person",
+            "name": "Juan Camilo Muñoz",
+            "url": "https://hking04.github.io/pagina-web-personal/",
+            "image": "https://hking04.github.io/pagina-web-personal/imagenes/camilo-840.jpg",
+            "jobTitle": "Aprendiz de Análisis y Desarrollo de Software (ADSO)",
+            "description": "Estudiante de Análisis y Desarrollo de Software con enfoque en desarrollo web, lógica de programación, bases de datos y entornos Linux.",
+            "email": "j4m.bck29@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "CO"
+            },
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Servicio Nacional de Aprendizaje (SENA)"
+            },
+            "knowsAbout": [
+                "HTML5", "CSS3", "JavaScript", "Python", "Flask",
+                "PostgreSQL", "Git", "GitHub", "Linux", "Java"
+            ],
+            "sameAs": [
+                "https://github.com/hking04",
+                "https://www.linkedin.com/in/camilo-mu%C3%B1oz-moscoso-6aa311416/"
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
 
-    </body>
-    </html>
+    <div class="scroll-progress" aria-hidden="true">
+        <span class="scroll-progress-bar" id="scroll-progress-bar"></span>
+    </div>
+
+    <!-- ============================================================
+         BARRA DE NAVEGACIÓN
+    ============================================================= -->
+    <header class="site-header" id="navbar">
+        <div class="shell header-inner">
+            <a href="#inicio" class="brand" aria-label="Inicio — Juan Camilo Muñoz">
+                <span class="brand-mark">JC</span><span class="brand-dot" aria-hidden="true">.</span>
+                <span class="brand-meta" aria-hidden="true">Portafolio</span>
+            </a>
+
+            <button
+                type="button"
+                class="nav-toggle"
+                id="nav-toggle"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="nav-menu"
+            >
+                <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+            </button>
+
+            <nav class="site-nav" id="nav-menu" aria-label="Navegación principal">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+                <a href="#formacion" class="nav-link">Formación</a>
+                <a href="#habilidades" class="nav-link">Habilidades</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#trayectoria" class="nav-link">Trayectoria</a>
+                <a href="#contacto" class="nav-cta">
+                    <span>Contacto</span>
+                    <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true" focusable="false">
+                        <path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido-principal" tabindex="-1">
+
+        <!-- ============================================================
+             01. INICIO
+        ============================================================= -->
+        <section class="hero section" id="inicio" aria-labelledby="hero-title">
+            <div class="shell hero-grid">
+                <div class="hero-copy">
+                    <p class="status reveal">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        APRENDIZ SENA · TECNOLOGÍA ADSO
+                    </p>
+
+                    <p class="eyebrow reveal">HOLA, MI NOMBRE ES</p>
+
+                    <h1 class="hero-title reveal" id="hero-title">
+                        <span class="hero-title-line">Juan Camilo</span>
+                        <span class="hero-title-line hero-title-accent">Muñoz</span>
+                    </h1>
+
+                    <p class="hero-role reveal">
+                        Construyendo soluciones de software funcionales, limpias y orientadas a problemas reales.
+                    </p>
+
+                    <p class="hero-text reveal">
+                        Estudiante de Análisis y Desarrollo de Software con enfoque en desarrollo web,
+                        lógica de programación, bases de datos y entornos Linux. Apasionado por aprender
+                        construyendo proyectos reales paso a paso.
+                    </p>
+
+                    <div class="hero-actions reveal">
+                        <a href="#proyectos" class="btn btn-primary">
+                            Explorar proyectos
+                            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true" focusable="false">
+                                <path d="M2 8h11M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#contacto" class="btn btn-ghost">Ponerse en contacto</a>
+                    </div>
+
+                    <ul class="hero-social reveal" aria-label="Perfiles profesionales">
+                        <li>
+                            <a href="https://github.com/hking04" target="_blank" rel="me noopener noreferrer" class="social-link">
+                                <span class="mono-tag" aria-hidden="true">GH</span>
+                                GitHub
+                                <span class="social-arrow" aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/camilo-mu%C3%B1oz-moscoso-6aa311416/" target="_blank" rel="me noopener noreferrer" class="social-link">
+                                <span class="mono-tag" aria-hidden="true">IN</span>
+                                LinkedIn
+                                <span class="social-arrow" aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="portrait reveal">
+                    <figure class="portrait-card">
+                        <div class="portrait-bar">
+                            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="portrait-file">camilo.profile</span>
+                        </div>
+                        <div class="portrait-media">
+                            <picture>
+                                <source
+                                    type="image/webp"
+                                    srcset="imagenes/camilo-420.webp 420w, imagenes/camilo-630.webp 630w, imagenes/camilo-840.webp 840w"
+                                    sizes="(max-width: 980px) 78vw, 420px"
+                                >
+                                <img
+                                    src="imagenes/camilo-840.jpg"
+                                    srcset="imagenes/camilo-420.jpg 420w, imagenes/camilo-630.jpg 630w, imagenes/camilo-840.jpg 840w"
+                                    sizes="(max-width: 980px) 78vw, 420px"
+                                    width="840"
+                                    height="796"
+                                    alt="Retrato de Juan Camilo Muñoz, aprendiz de desarrollo de software"
+                                    fetchpriority="high"
+                                    decoding="async"
+                                >
+                            </picture>
+                        </div>
+                        <figcaption class="portrait-bar portrait-caption">
+                            <span>COLOMBIA</span>
+                            <span class="accent-text">EN FORMACIÓN</span>
+                        </figcaption>
+                    </figure>
+                    <span class="portrait-outline" aria-hidden="true"></span>
+                    <span class="portrait-index" aria-hidden="true">01</span>
+                </div>
+            </div>
+
+            <div class="shell hero-foot" aria-hidden="true">
+                <span class="hero-foot-label">DESPLÁZATE</span>
+                <span class="hero-foot-line"></span>
+                <span class="hero-foot-label">PORTAFOLIO · <span data-year>2026</span></span>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             02. SOBRE MÍ
+        ============================================================= -->
+        <section class="section" id="sobre-mi" aria-labelledby="sobre-titulo">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <div class="section-kicker">
+                        <span class="section-index">01</span>
+                        <span class="section-label">Sobre mí</span>
+                        <span class="section-rule" aria-hidden="true"></span>
+                    </div>
+                    <h2 id="sobre-titulo">Mentalidad de crecimiento y <em>enfoque práctico.</em></h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-quote reveal">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <p class="lead-statement">
+                            No se trata únicamente de escribir código, sino de comprender un problema
+                            y diseñar una solución clara, útil y bien estructurada.
+                        </p>
+                        <div class="about-meta" aria-hidden="true">
+                            <span>SENA</span>
+                            <span>ADSO</span>
+                            <span>COLOMBIA</span>
+                        </div>
+                    </div>
+
+                    <div class="about-main">
+                        <div class="about-text reveal">
+                            <p>
+                                Soy <strong>Juan Camilo Muñoz</strong>, aprendiz del Servicio Nacional de Aprendizaje (SENA)
+                                en el programa <strong>Tecnólogo en Análisis y Desarrollo de Software (ADSO)</strong>.
+                            </p>
+                            <p>
+                                Mi interés por la tecnología nace de entender cómo funcionan los sistemas por dentro
+                                y cómo el software puede optimizar tareas reales. Disfruto trabajar tanto en la
+                                lógica del servidor y las bases de datos como en la construcción de interfaces web claras.
+                            </p>
+                            <p>
+                                Actualmente busco fortalecer mis fundamentos técnicos mediante proyectos prácticos,
+                                manteniendo una disciplina de mejora constante para integrarme de forma sólida al
+                                sector tecnológico.
+                            </p>
+                        </div>
+
+                        <div class="pillar-list">
+                            <article class="pillar reveal">
+                                <span class="pillar-index" aria-hidden="true">01</span>
+                                <div>
+                                    <h3>Aprendizaje continuo</h3>
+                                    <p>Constante exploración de buenas prácticas, arquitectura y herramientas modernas.</p>
+                                </div>
+                            </article>
+                            <article class="pillar reveal">
+                                <span class="pillar-index" aria-hidden="true">02</span>
+                                <div>
+                                    <h3>Resolución de problemas</h3>
+                                    <p>Análisis lógico para transformar necesidades cotidianas en aplicaciones funcionales.</p>
+                                </div>
+                            </article>
+                            <article class="pillar reveal">
+                                <span class="pillar-index" aria-hidden="true">03</span>
+                                <div>
+                                    <h3>Curiosidad tecnológica</h3>
+                                    <p>Interés genuino por el ecosistema Linux, el desarrollo web y el software libre.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             03. FORMACIÓN
+        ============================================================= -->
+        <section class="section" id="formacion" aria-labelledby="formacion-titulo">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <div class="section-kicker">
+                        <span class="section-index">02</span>
+                        <span class="section-label">Formación</span>
+                        <span class="section-rule" aria-hidden="true"></span>
+                    </div>
+                    <h2 id="formacion-titulo">Preparación <em>académica y técnica.</em></h2>
+                </div>
+
+                <article class="education reveal">
+                    <div class="education-side">
+                        <span class="badge-live">
+                            <span class="badge-dot" aria-hidden="true"></span>
+                            EN CURSO
+                        </span>
+                        <p class="education-institution">SENA · Colombia</p>
+                    </div>
+
+                    <div class="education-body">
+                        <h3>Tecnólogo en Análisis y Desarrollo de Software (ADSO)</h3>
+                        <p>
+                            Programa de formación integral enfocado en el ciclo de vida del software:
+                            levantamiento de requerimientos, modelado, programación, gestión de bases
+                            de datos, pruebas y despliegue de aplicaciones.
+                        </p>
+
+                        <ul class="tag-list" aria-label="Áreas de formación">
+                            <li>Lógica de programación</li>
+                            <li>Ingeniería de requisitos</li>
+                            <li>Bases de datos relacionales</li>
+                            <li>Desarrollo web</li>
+                            <li>Control de versiones</li>
+                            <li>Entornos Linux</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             04. HABILIDADES
+        ============================================================= -->
+        <section class="section" id="habilidades" aria-labelledby="habilidades-titulo">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <div class="section-kicker">
+                        <span class="section-index">03</span>
+                        <span class="section-label">Habilidades</span>
+                        <span class="section-rule" aria-hidden="true"></span>
+                    </div>
+                    <h2 id="habilidades-titulo">Stack tecnológico y <em>herramientas.</em></h2>
+                    <p class="section-sub">
+                        Tecnologías que aplico en mis proyectos actuales y áreas en las que continúo profundizando.
+                    </p>
+                </div>
+
+                <div class="skill-list">
+                    <article class="skill reveal">
+                        <span class="skill-index" aria-hidden="true">01</span>
+                        <div class="skill-body">
+                            <p class="skill-code">FRONTEND</p>
+                            <h3>HTML5 &amp; CSS3</h3>
+                            <p>Maquetación semántica, diseño responsivo, Flexbox, CSS Grid y arquitectura de estilos limpia.</p>
+                        </div>
+                        <span class="skill-level level-active">Práctica activa</span>
+                    </article>
+
+                    <article class="skill reveal">
+                        <span class="skill-index" aria-hidden="true">02</span>
+                        <div class="skill-body">
+                            <p class="skill-code">LENGUAJE WEB</p>
+                            <h3>JavaScript</h3>
+                            <p>Manipulación del DOM, eventos, validaciones, interactividad y lógica en el navegador.</p>
+                        </div>
+                        <span class="skill-level level-active">Práctica activa</span>
+                    </article>
+
+                    <article class="skill reveal">
+                        <span class="skill-index" aria-hidden="true">03</span>
+                        <div class="skill-body">
+                            <p class="skill-code">BACKEND</p>
+                            <h3>Python &amp; Flask</h3>
+                            <p>Desarrollo de lógica de negocio, rutas web, estructura modular y aplicaciones servidor.</p>
+                        </div>
+                        <span class="skill-level level-active">Práctica activa</span>
+                    </article>
+
+                    <article class="skill reveal">
+                        <span class="skill-index" aria-hidden="true">04</span>
+                        <div class="skill-body">
+                            <p class="skill-code">DATOS</p>
+                            <h3>PostgreSQL</h3>
+                            <p>Diseño de tablas relacionales, consultas SQL y persistencia de información estructurada.</p>
+                        </div>
+                        <span class="skill-level level-active">Práctica activa</span>
+                    </article>
+
+                    <article class="skill reveal">
+                        <span class="skill-index" aria-hidden="true">05</span>
+                        <div class="skill-body">
+                            <p class="skill-code">SISTEMAS &amp; FLUJO</p>
+                            <h3>Git, GitHub &amp; Linux</h3>
+                            <p>Control de versiones, gestión de repositorios, terminal y entornos de desarrollo en Linux.</p>
+                        </div>
+                        <span class="skill-level level-active">Uso cotidiano</span>
+                    </article>
+
+                    <article class="skill reveal">
+                        <span class="skill-index" aria-hidden="true">06</span>
+                        <div class="skill-body">
+                            <p class="skill-code">FUNDAMENTOS OOP</p>
+                            <h3>Java</h3>
+                            <p>Estudio de programación orientada a objetos, tipado estático y estructuras de datos.</p>
+                        </div>
+                        <span class="skill-level level-exploring">En exploración</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             05. PROYECTOS
+        ============================================================= -->
+        <section class="section" id="proyectos" aria-labelledby="proyectos-titulo">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <div class="section-kicker">
+                        <span class="section-index">04</span>
+                        <span class="section-label">Proyectos</span>
+                        <span class="section-rule" aria-hidden="true"></span>
+                    </div>
+                    <h2 id="proyectos-titulo">Desarrollo aplicado a <em>casos reales.</em></h2>
+                    <p class="section-sub">
+                        Proyectos construidos para consolidar arquitectura, lógica backend y experiencia de usuario.
+                    </p>
+                </div>
+
+                <article class="project reveal">
+                    <div class="project-main">
+                        <div class="project-top">
+                            <div class="project-badges">
+                                <span class="badge-featured">PROYECTO DESTACADO</span>
+                                <span class="badge-status">
+                                    <span class="badge-dot" aria-hidden="true"></span>
+                                    En desarrollo activo
+                                </span>
+                            </div>
+                            <span class="project-index" aria-hidden="true">01</span>
+                        </div>
+
+                        <h3>Planificador de Horarios Empresariales</h3>
+                        <p class="project-summary">
+                            Aplicación web orientada a la gestión centralizada de empleados y la asignación
+                            organizada de turnos laborales. Diseñada para facilitar la administración
+                            operativa mediante una interfaz web clara conectada a una base de datos relacional.
+                        </p>
+
+                        <ul class="project-highlights">
+                            <li>Registro y administración estructurada de personal y disponibilidad.</li>
+                            <li>Asignación y control de turnos laborales desde un panel web.</li>
+                            <li>Persistencia segura de datos con modelo relacional en PostgreSQL.</li>
+                        </ul>
+                    </div>
+
+                    <aside class="project-side" aria-label="Detalles del proyecto">
+                        <p class="side-label">Stack del proyecto</p>
+                        <ul class="tag-list" aria-label="Tecnologías utilizadas">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>PostgreSQL</li>
+                            <li>JavaScript</li>
+                        </ul>
+
+                        <a
+                            href="https://github.com/hking04"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-outline project-link"
+                            aria-label="Ver el perfil de Juan Camilo Muñoz en GitHub"
+                        >
+                            Ver perfil en GitHub
+                            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true" focusable="false">
+                                <path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </aside>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             06. TRAYECTORIA
+        ============================================================= -->
+        <section class="section" id="trayectoria" aria-labelledby="trayectoria-titulo">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <div class="section-kicker">
+                        <span class="section-index">05</span>
+                        <span class="section-label">Trayectoria</span>
+                        <span class="section-rule" aria-hidden="true"></span>
+                    </div>
+                    <h2 id="trayectoria-titulo">Evolución y <em>proyección profesional.</em></h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline-item reveal">
+                        <span class="timeline-step">ETAPA 01 · FUNDAMENTOS</span>
+                        <h3>Bases de programación y entorno Linux</h3>
+                        <p>
+                            Adquisición de lógica algorítmica, manejo de terminal en Linux, control de
+                            versiones con Git y estructuración web con HTML5 y CSS3.
+                        </p>
+                    </li>
+
+                    <li class="timeline-item reveal">
+                        <span class="timeline-step">ETAPA 02 · CONSTRUCCIÓN ACTUAL</span>
+                        <h3>Desarrollo web Full Stack con Python y PostgreSQL</h3>
+                        <p>
+                            Integración de backend con Flask, diseño de bases de datos relacionales e
+                            interactividad con JavaScript a través del Planificador de Horarios Empresariales.
+                        </p>
+                    </li>
+
+                    <li class="timeline-item timeline-item-next reveal">
+                        <span class="timeline-step">ETAPA 03 · PRÓXIMO OBJETIVO</span>
+                        <h3>Consolidación profesional y aporte en equipos de desarrollo</h3>
+                        <p>
+                            Profundizar en buenas prácticas de ingeniería de software, pruebas y arquitectura
+                            para aportar valor real en proyectos tecnológicos y entornos colaborativos.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             07. CONTACTO
+        ============================================================= -->
+        <section class="section section-contact" id="contacto" aria-labelledby="contacto-titulo">
+            <div class="shell">
+                <div class="contact-panel reveal">
+                    <div class="section-kicker">
+                        <span class="section-index">06</span>
+                        <span class="section-label">Contacto</span>
+                        <span class="section-rule" aria-hidden="true"></span>
+                    </div>
+
+                    <h2 id="contacto-titulo">¿Conversamos sobre <em>tecnología o proyectos?</em></h2>
+                    <p class="contact-text">
+                        Estoy disponible para conectar con instructores, compañeros, reclutadores y equipos
+                        de desarrollo interesados en compartir conocimiento o explorar oportunidades de crecimiento.
+                    </p>
+
+                    <div class="mail-row">
+                        <a href="mailto:j4m.bck29@gmail.com" class="mail-link">j4m.bck29@gmail.com</a>
+                        <button
+                            type="button"
+                            class="copy-btn"
+                            id="copy-email-btn"
+                            data-email="j4m.bck29@gmail.com"
+                            aria-label="Copiar correo electrónico j4m.bck29@gmail.com"
+                        >
+                            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true" focusable="false">
+                                <rect x="5" y="5" width="8" height="8" rx="1.4" stroke="currentColor" stroke-width="1.4"/>
+                                <path d="M11 3.2H3.4A1.4 1.4 0 0 0 2 4.6v7.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                            </svg>
+                            <span class="copy-btn-label">Copiar correo</span>
+                        </button>
+                        <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+                    </div>
+
+                    <div class="contact-grid">
+                        <a href="https://github.com/hking04" target="_blank" rel="me noopener noreferrer" class="contact-item">
+                            <span class="contact-label">Código y repositorios</span>
+                            <span class="contact-value">
+                                GitHub
+                                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true" focusable="false">
+                                    <path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/camilo-mu%C3%B1oz-moscoso-6aa311416/" target="_blank" rel="me noopener noreferrer" class="contact-item">
+                            <span class="contact-label">Perfil profesional</span>
+                            <span class="contact-value">
+                                LinkedIn
+                                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true" focusable="false">
+                                    <path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================================
+         PIE DE PÁGINA
+    ============================================================= -->
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <a href="#inicio" class="brand brand-footer" aria-label="Volver al inicio — Juan Camilo Muñoz">
+                <span class="brand-mark">JC</span><span class="brand-dot" aria-hidden="true">.</span>
+            </a>
+
+            <p class="footer-credit">
+                Diseñado y desarrollado por <strong>Juan Camilo Muñoz</strong> · Aprendiz ADSO SENA.
+            </p>
+
+            <p class="footer-copy">
+                © <span data-year>2026</span> · Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <button type="button" class="to-top" id="to-top" aria-label="Volver arriba">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true" focusable="false">
+            <path d="M8 13V3M3 8l5-5 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

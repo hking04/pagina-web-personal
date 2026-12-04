@@ -1,0 +1,388 @@
+================================================================================
+PORTAFOLIO PERSONAL — ANÁLISIS Y REGISTRO DE CAMBIOS
+================================================================================
+Fecha del análisis original: 4 de diciembre de 2026
+Última actualización: 4 de diciembre de 2026 (rediseño completado)
+Archivos revisados: index.html, estilos.css, script.js, imagenes/, README.md
+
+Nota: la parte final de este documento (a partir de "ANÁLISIS DEL ESTADO
+ANTERIOR") describe cómo estaba el proyecto ANTES del rediseño y se conserva
+como referencia histórica. El estado real de los archivos es el que se describe
+a continuación; la mayoría de las "mejoras pendientes" de esa parte ya se
+aplicaron.
+
+================================================================================
+ESTADO ACTUAL: REDISEÑO COMPLETADO (4 DE DICIEMBRE DE 2026)
+================================================================================
+
+Qué se hizo
+-----------
+Se rediseñó por completo la presentación de la página sin alterar el contenido
+personal (nombre, formación, habilidades, proyecto, trayectoria y contacto) ni
+las 7 secciones existentes. La nueva identidad visual se llama "editorial warm
+noir":
+
+- Fondo negro cálido (#0a0a0b), texto crema (#f4efe6) y acento bermellón
+  (#ff6b3d).
+- Títulos con Fraunces (serif expresiva) y cuerpo con Manrope (sans legible);
+  etiquetas técnicas con la monoespaciada del sistema.
+- Composición editorial: retícula amplia, numeración de secciones, reglas
+  finas, retrato enmarcado tipo ventana y microinteracciones discretas.
+- Responsive probado de 320 px a 1440 px, sin desbordes horizontales.
+
+Cambios por archivo
+-------------------
+index.html
+  - Reescrito con HTML5 semántico válido y jerarquía de encabezados correcta.
+  - Se conservaron todos los textos y enlaces personales.
+  - Se añadieron metadatos SEO: description, author, theme-color, canonical,
+    Open Graph, Twitter Card e imagen social 1200x630.
+  - Datos estructurados JSON-LD (ProfilePage + Person).
+  - Favicon SVG, apple-touch-icon, precarga del retrato y <picture> con
+    srcset/sizes para servir WebP con respaldo JPEG.
+  - Se corrigió el HTML desbalanceado de la sección de contacto.
+  - Se implementó el botón de copiar correo que antes era código muerto.
+  - El botón del proyecto destacado ahora apunta al perfil de GitHub
+    (https://github.com/hking04) con el texto "Ver perfil en GitHub", porque
+    no se encontró un repositorio público del Planificador de Horarios.
+  - Se añadió un fallback <noscript> para que la página siga siendo usable sin
+    JavaScript.
+
+estilos.css
+  - Reescrito por completo (14 bloques comentados) con un sistema de tokens en
+    :root para colores, tipografías, radios, contenedor y navegación.
+  - Componentes nuevos: botones, etiquetas, cabecera sticky, hero, secciones,
+    pilares, tarjeta de formación, lista de habilidades, proyecto, timeline,
+    contacto y pie de página.
+  - Estados de foco visibles (:focus-visible), selección de texto y skip link.
+  - Se respeta prefers-reduced-motion y se evita el scroll suave cuando el
+    usuario prefiere movimiento reducido.
+  - Breakpoints en 1100, 980, 900, 760, 560 y 400 px.
+
+script.js
+  - Reescrito sin dependencias externas.
+  - Menú móvil accesible: bloqueo del scroll del body, foco contenido, cierre
+    con Escape, clic fuera o al navegar, restauración del foco, aria-expanded y
+    atributo inert cuando el menú está cerrado.
+  - ScrollSpy más fiable (por posición de las secciones, con caso especial para
+    el final de la página) y aria-current="location".
+  - Barra de progreso de lectura.
+  - Botón "volver arriba".
+  - Animaciones de aparición con IntersectionObserver y fallback sin soporte.
+  - Copiar correo con Clipboard API y fallback con execCommand.
+  - Año automático en todas las apariciones ([data-year]).
+
+imagenes/
+  - Se conservó camilo.png original como fuente.
+  - Se generaron derivados optimizados: camilo-420/630/840 en WebP y JPEG
+    (11-58 KB frente a 829 KB del original).
+  - favicon.svg, apple-touch-icon.png y og-cover.png (1200x630) nuevos.
+
+SEO y publicación
+  - robots.txt y sitemap.xml nuevos, apuntando al sitio real
+    https://hking04.github.io/pagina-web-personal/.
+  - README.md nuevo con estructura, sistema de diseño, funcionalidades,
+    accesibilidad, rendimiento y publicación.
+
+Problemas del análisis anterior que quedaron resueltos
+------------------------------------------------------
+1. HTML desbalanceado en contacto ...................... Corregido.
+2. Copiar correo muerto ............................... Implementado y probado.
+3. Enlace de proyecto falso (github.com) .............. Ahora apunta al perfil.
+4. Trabajo sin commitear .............................. Sigue sin commitear (a
+                                                        propósito; no se pidió).
+5. Archivo residual imagenes/imagenes ................. Conservado; pendiente de
+                                                        tu autorización para
+                                                        eliminarlo.
+6. Imagen de 832 KB ................................... Optimizada con srcset.
+7. Dimensiones declaradas incorrectas ................. Corregidas según el PNG.
+8. Desbordamiento del menú entre 769 y 900 px ......... Breakpoint móvil en 900.
+9. Menú móvil sin bloqueo de scroll ni focus trap ..... Implementado.
+10. 100vh inestable en móvil .......................... Uso de 100svh + fallback.
+11. Faltaban OG, canonical, favicon, robots, sitemap ... Añadidos.
+12. Dependencia de Google Fonts ....................... Reducida a 2 familias y
+                                                        menos pesos; sigue siendo
+                                                        externa.
+13. aria-current="page" en enlaces internos ........... Cambiado a "location".
+14. Logo del footer sin nombre accesible .............. Corregido.
+15. Clases CSS sin reglas ............................. Eliminadas.
+16. ScrollSpy poco fiable al final .................... Corregido y probado.
+17. Contenido mejorable ............................... No se tocó: no se debe
+                                                        inventar información.
+18. Sin README ........................................ Añadido.
+19. Detalles menores de JS ............................ Corregidos (timer
+                                                        limpiado y guardas).
+
+Verificación realizada
+----------------------
+- Validación W3C (validator.nu): 0 errores y 0 advertencias.
+- axe-core 4.10.2 (WCAG 2.1 A/AA): 0 violaciones, 22 comprobaciones superadas.
+- Chrome headless: 0 errores de consola ni excepciones.
+- Sin desbordamiento horizontal en 320, 390, 560, 768, 900, 1024 y 1440 px.
+- Menú móvil, ScrollSpy, copiar correo y botón volver arriba probados con
+  eventos reales.
+- Imagen principal servida como WebP de 420 px con respaldo JPEG.
+
+Pendientes y decisiones que necesitan tu confirmación
+-----------------------------------------------------
+- Enlazar el repositorio real del Planificador de Horarios si existe. Si no,
+  el botón seguirá llevando al perfil de GitHub.
+- Eliminar o conservar imagenes/imagenes (residuo de 1 byte). No se borró.
+- Hacer git add/commit/push cuando lo autorices. No se ha publicado nada.
+- Añadir fechas a la trayectoria o más proyectos requeriría información real
+  que no está en el proyecto.
+
+Cómo verlo en local
+-------------------
+  cd /home/jc/pagina-web-personal
+  python3 -m http.server 8000
+  Abrir http://localhost:8000/
+
+Nota: abrir el archivo con file:// también muestra la página, pero el copiado al
+portapapeles puede bloquearse porque no es un contexto seguro. localhost sí lo
+es.
+
+================================================================================
+ANÁLISIS DEL ESTADO ANTERIOR (REFERENCIA HISTÓRICA)
+================================================================================
+A continuación se conserva el análisis original del proyecto, escrito antes del
+rediseño. Úsalo solo como contexto: varios de sus puntos ya están resueltos.
+
+
+--------------------------------------------------------------------------------
+RESUMEN GENERAL
+--------------------------------------------------------------------------------
+Es un portafolio personal estático de una sola página (one-page) para Juan
+Camilo Muñoz, aprendiz SENA de ADSO. No usa frameworks, build tools ni
+dependencias locales: son 3 archivos que se abren directamente en el navegador,
+más una imagen. El diseño es oscuro, tipo "terminal/desarrollador", con acentos
+cian, tipografías Space Grotesk + DM Sans + JetBrains Mono y animaciones de
+aparición al hacer scroll.
+
+El repositorio (origin: github.com/hking04/pagina-web-personal) tiene una versión
+anterior muy básica; el rediseño actual está SIN COMMITEAR (index.html y
+estilos.css modificados, script.js sin trackear). Conviene commitearlo pronto
+para no perderlo.
+
+================================================================================
+1. CÓMO ESTÁ ESTRUCTURADO
+================================================================================
+
+Estructura de archivos:
+
+pagina-web-personal/
+├── index.html        (456 líneas, 24 KB)
+├── estilos.css       (1232 líneas, 28 KB)
+├── script.js         (143 líneas, 5 KB)
+├── imagenes/
+│   ├── camilo.png    (924×876, RGBA, 832 KB)
+│   └── imagenes      (archivo vacío de 1 byte, residuo)
+└── .git/
+
+Flujo de carga: index.html carga Google Fonts → estilos.css → al final del
+<body>, script.js. Todo el JS se ejecuta tras DOMContentLoaded.
+
+La página tiene 7 secciones ancladas dentro de <main>:
+
+  #   Sección       id              Contenido
+  --- ------------- --------------- ------------------------------------------
+  1   Inicio        inicio          Hero, foto en tarjeta tipo ventana, CTA,
+                                    GitHub/LinkedIn
+  2   Sobre mí      sobre-mi        Cita, 3 pilares, narrativa personal
+  3   Formación     formacion       Tarjeta SENA ADSO con tags
+  4   Habilidades   habilidades     6 tarjetas de stack
+  5   Proyectos     proyectos       1 proyecto destacado (Planificador de
+                                    Horarios)
+  6   Trayectoria   trayectoria     Timeline de 3 etapas
+  7   Contacto      contacto        GitHub, LinkedIn y correo
+
+Más header (navbar sticky), footer y un skip-link de accesibilidad.
+
+================================================================================
+2. QUÉ HACE CADA ARCHIVO
+================================================================================
+
+--------------------------------------------------------------------------------
+index.html
+--------------------------------------------------------------------------------
+- HTML5 semántico (header, nav, main, section, article, footer), lang="es".
+- Metadatos: charset, viewport, description y theme-color (no hay OG/Twitter/
+  canonical/favicon).
+- Fuentes de Google con preconnect.
+- Navbar con logo, botón hamburguesa accesible (aria-expanded, aria-controls) y
+  7 enlaces.
+- Contenido completo del portafolio, con enlaces externos correctamente
+  protegidos (target="_blank" rel="noopener noreferrer").
+- Imagen con alt, width y height (aunque no coinciden con el archivo real, ver
+  mejoras).
+- Script cargado al final, sin defer (correcto en esa posición).
+
+--------------------------------------------------------------------------------
+estilos.css
+--------------------------------------------------------------------------------
+Organizado en 14 bloques numerados y comentados:
+   1. Variables/design tokens (colores, fuentes, radios, contenedor, transición).
+   2. Reset y base (box-sizing, fondo con cuadrícula, :focus-visible, skip-link).
+   3. Navbar (sticky, blur, estado .scrolled, hamburguesa animada).
+   4. Estructura de secciones (.section, .section-alt, encabezados).
+   5. Hero (grid 2 columnas, pill de estado, botones, tarjeta retrato).
+   6. Sobre mí (grid, pilares, narrativa).
+   7. Formación.
+   8. Habilidades (grid de 3 columnas).
+   9. Proyectos (tarjeta destacada, tags, highlights).
+  10. Trayectoria (timeline con línea degradada y marcadores).
+  11. Contacto (grid de 3 tarjetas).
+  12. Footer.
+  13. Animaciones .reveal + @media (prefers-reduced-motion: reduce).
+  14. Responsive: breakpoints en 960, 768 y 560 px.
+
+Buenas prácticas presentes: variables CSS consistentes, clamp() para tipografía
+fluida, scroll-padding-top para anclas, -webkit-backdrop-filter, :focus-visible
+y respeto a movimiento reducido.
+
+--------------------------------------------------------------------------------
+script.js
+--------------------------------------------------------------------------------
+Seis funcionalidades, todas dentro de DOMContentLoaded:
+   1. Año automático en el footer (#year).
+   2. Menú móvil accesible: toggle, cierre al pulsar un enlace, con Escape
+      (devolviendo el foco) y al hacer clic fuera; sincroniza aria-expanded/
+      aria-label.
+   3. Sombra de navbar al hacer scroll (clase .scrolled a partir de 20 px,
+      listener passive).
+   4. ScrollSpy: IntersectionObserver marca el enlace activo según la sección
+      visible y añade aria-current.
+   5. Animación reveal: IntersectionObserver añade .visible y deja de observar;
+      si no hay soporte, muestra todo directamente. También aplica el fallback
+      si no hay elementos.
+   6. Copiar correo al portapapeles: usa navigator.clipboard con fallback de
+      texto.
+
+--------------------------------------------------------------------------------
+imagenes/
+--------------------------------------------------------------------------------
+- camilo.png: retrato real, 924×876 px, 832 KB. No se pudo ver su contenido
+  visual porque el modelo de IA usado no admite entrada de imágenes; solo se
+  inspeccionaron sus metadatos.
+- imagenes/imagenes: archivo vacío de 1 byte, claramente un residuo
+  (probablemente de un git mv o un "Create imagenes" del historial).
+
+================================================================================
+3. FUNCIONALIDADES ACTUALES
+================================================================================
+
+  Funcionalidad                                        Estado
+  ---------------------------------------------------- ------------------------
+  Navegación por anclas con scroll suave               Activa
+  Navbar sticky con blur y sombra dinámica             Activa
+  Menú hamburguesa móvil (Esc, click fuera, cierre     Activa
+    por enlace)
+  ScrollSpy con aria-current                           Activa
+  Animaciones de aparición al scroll                   Activa (con fallback y
+                                                       reduced-motion)
+  Año del footer automático                            Activa
+  Enlaces a GitHub / LinkedIn / mailto:                Activos
+  Skip link y foco visible                             Activos
+  Copiar correo al portapapeles                        INACTIVA: el JS busca
+                                                       #copy-email-btn, pero
+                                                       ese botón no existe en el
+                                                       HTML. Solo queda el
+                                                       span#copy-feedback.
+  Enlaces del proyecto                                 El botón "Ver en GitHub"
+                                                       apunta a
+                                                       https://github.com/
+                                                       (placeholder)
+
+================================================================================
+4. PROBLEMAS Y MEJORAS POTENCIALES
+================================================================================
+
+--------------------------------------------------------------------------------
+PRIORIDAD ALTA (bugs / correctitud)
+--------------------------------------------------------------------------------
+1. HTML desbalanceado en la sección de contacto (index.html:429-433). Hay un
+   </div> de más: el parser detecta un cierre de div donde debería cerrarse
+   section. El navegador lo corrige solo, pero el marcado es inválido y la
+   indentación del bloque está rota. Además, el span#copy-feedback queda
+   huérfano, lo que sugiere que se eliminó un botón de copiar.
+2. Funcionalidad de copiar correo muerta: sobran script.js:125-142 y los
+   estilos .copy-wrapper/.btn-copy (estilos.css:1037-1058), y falta el botón.
+   Decidir: añadirlo (<button id="copy-email-btn" data-email="...">Copiar
+   correo</button>) o limpiar el código.
+3. Enlace de proyecto falso: index.html:339 → href="https://github.com/". Debe
+   apuntar al repo real o mostrar "Repositorio privado / Próximamente".
+4. Trabajo sin commitear: estilos.css e index.html tienen cambios y script.js
+   no está en Git. Un git add + commit evita pérdidas.
+5. Archivo residual imagenes/imagenes (1 byte): eliminar.
+
+--------------------------------------------------------------------------------
+PRIORIDAD MEDIA (rendimiento / UX)
+--------------------------------------------------------------------------------
+6. Imagen demasiado pesada: 832 KB para mostrarse a ~350 px de ancho. Conviene
+   redimensionar a ~700 px de ancho, convertir a WebP/AVIF (bajaría a 50-150 KB)
+   y usar srcset. Es el recurso más costoso de la página.
+7. Dimensiones declaradas incorrectas: el HTML declara 400×500, pero el PNG es
+   924×876 (casi cuadrado). El CSS fuerza aspect-ratio: 4/5 + object-fit: cover,
+   así que el navegador recorta los lados; verifica que el encuadre no corte la
+   cara y ajusta object-position o usa una imagen ya recortada.
+8. Posible desbordamiento del menú entre 769 y ~900 px: el menú de escritorio
+   (6 enlaces + CTA, gap 28 px) solo colapsa a los 768 px. En anchos intermedios
+   puede apretarse o desbordar. Recomiendo subir el breakpoint del menú a
+   900-960 px.
+9. Menú móvil sin bloqueo de scroll ni focus trap: al abrirlo, el fondo sigue
+   scrolleando; con teclado, el foco puede salir del menú. Añadir overflow:
+   hidden al body y contener el foco.
+10. min-height: 100vh en el hero: en móviles con barra de herramientas dinámica
+    causa saltos; 100svh/100dvh es más estable.
+
+--------------------------------------------------------------------------------
+PRIORIDAD MEDIA (SEO / compartir)
+--------------------------------------------------------------------------------
+11. Faltan metadatos sociales y de indexación: no hay Open Graph, Twitter Card,
+    canonical, favicon, robots.txt, sitemap.xml ni datos estructurados Person
+    (JSON-LD). Al compartir el enlace no se verá una tarjeta atractiva. La
+    description y el <title> sí están bien.
+12. Dependencia de Google Fonts: 3 familias y ~9 pesos, bloqueando el render.
+    Considera autoalojar/subconjuntar o reducir pesos. display=swap ya está bien
+    puesto.
+
+--------------------------------------------------------------------------------
+PRIORIDAD BAJA (accesibilidad / mantenibilidad)
+--------------------------------------------------------------------------------
+13. aria-current="page" en enlaces internos: semánticamente "location" es más
+    correcto para navegación dentro de la misma página.
+14. Logo del footer sin nombre accesible: index.html:440 es un enlace con solo
+    "<JC./>"; el del header sí tiene aria-label. Añadírselo al del footer.
+15. Clases CSS sin reglas: .about-highlight, .hero-content, .project-actions,
+    .project-featured están en el HTML pero no se estilizan. No rompen nada,
+    pero pueden confundir (.project-featured sugiere un estilo que no existe).
+16. ScrollSpy: si varias secciones intersectan, gana la última entrada del
+    observer; en el fondo de la página "Contacto" puede no marcarse. Un cálculo
+    por posición o un caso especial para el final lo haría más fiable.
+17. Contenido mejorable: un solo proyecto, timeline sin fechas/años, sin CV
+    descargable y sin formulario de contacto (solo mailto:). Añadir 2-3
+    proyectos y fechas daría más credibilidad.
+18. Sin README.md, LICENSE ni configuración de despliegue (GitHub Pages
+    encajaría perfecto para este repo).
+19. Detalles menores de JS: el setTimeout del feedback no se limpia si se pulsa
+    varias veces; navbar.contains asume que navbar existe (hoy sí existe, pero
+    es frágil).
+
+--------------------------------------------------------------------------------
+FORTALEZAS A CONSERVAR
+--------------------------------------------------------------------------------
+Semántica y jerarquía de encabezados correctas, buen sistema de design tokens,
+skip link, :focus-visible, prefers-reduced-motion, rel="noopener noreferrer",
+carga de fuentes con preconnect, scroll-padding para anclas y un CSS muy legible
+y comentado. La base es sólida; los puntos anteriores son refinamientos, no
+reescrituras.
+
+================================================================================
+NOTA FINAL
+================================================================================
+Este cierre corresponde al análisis original. El estado real de hoy está
+descrito al principio del documento ("ESTADO ACTUAL: REDISEÑO COMPLETADO"):
+HTML corregido, copiar correo funcionando, proyecto enlazado al perfil, imagen
+optimizada, SEO añadido y verificación con W3C y axe sin errores. Lo único que
+sigue pendiente son decisiones de contenido y la publicación en Git.
+================================================================================
