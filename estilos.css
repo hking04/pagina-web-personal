@@ -653,7 +653,7 @@ main section:focus {
 }
 
 .portrait-media {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4 / 3;
     background: #0c0c0d;
 }
 

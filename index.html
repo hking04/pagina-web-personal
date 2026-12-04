@@ -33,13 +33,11 @@
     <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="imagenes/apple-touch-icon.png">
 
-    <!-- Imagen principal: se precarga la versión WebP para mejorar el LCP. -->
+    <!-- Imagen principal: se precarga el retrato original para LCP. -->
     <link
         rel="preload"
         as="image"
-        href="imagenes/camilo-420.webp"
-        imagesrcset="imagenes/camilo-420.webp 420w, imagenes/camilo-630.webp 630w, imagenes/camilo-840.webp 840w"
-        imagesizes="(max-width: 980px) 78vw, 420px"
+        href="imagenes/camilo.png"
         fetchpriority="high"
     >
 
@@ -206,23 +204,14 @@
                             <span class="portrait-file">camilo.profile</span>
                         </div>
                         <div class="portrait-media">
-                            <picture>
-                                <source
-                                    type="image/webp"
-                                    srcset="imagenes/camilo-420.webp 420w, imagenes/camilo-630.webp 630w, imagenes/camilo-840.webp 840w"
-                                    sizes="(max-width: 980px) 78vw, 420px"
-                                >
-                                <img
-                                    src="imagenes/camilo-840.jpg"
-                                    srcset="imagenes/camilo-420.jpg 420w, imagenes/camilo-630.jpg 630w, imagenes/camilo-840.jpg 840w"
-                                    sizes="(max-width: 980px) 78vw, 420px"
-                                    width="840"
-                                    height="796"
-                                    alt="Retrato de Juan Camilo Muñoz, aprendiz de desarrollo de software"
-                                    fetchpriority="high"
-                                    decoding="async"
-                                >
-                            </picture>
+                            <img
+                                src="imagenes/camilo.png"
+                                width="1600"
+                                height="1200"
+                                alt="Retrato de Juan Camilo Muñoz, aprendiz de desarrollo de software"
+                                fetchpriority="high"
+                                decoding="async"
+                            >
                         </div>
                         <figcaption class="portrait-bar portrait-caption">
                             <span>COLOMBIA</span>
