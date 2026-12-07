@@ -15,8 +15,6 @@ pagina-web-personal/
 ├── script.js             Navegación, ScrollSpy, animaciones y copiar correo
 ├── imagenes/
 │   ├── camilo.png        Retrato original (se conserva como fuente)
-│   ├── camilo-*.webp     Retrato optimizado (420 / 630 / 840 px)
-│   ├── camilo-*.jpg      Respaldo para navegadores sin WebP
 │   ├── favicon.svg       Icono del sitio
 │   ├── apple-touch-icon.png
 │   └── og-cover.png      Portada para compartir en redes (1200 × 630)
@@ -24,19 +22,6 @@ pagina-web-personal/
 ├── sitemap.xml
 └── ANALISIS-PROYECTO.txt Análisis del estado anterior al rediseño
 ```
-
-## Ver el sitio en local
-
-Desde la carpeta del proyecto:
-
-```bash
-python3 -m http.server 8000
-```
-
-Abrir `http://localhost:8000/`. No abras `index.html` con `file://` si quieres
-probar el copiado al portapapeles, porque el navegador lo bloquea fuera de
-contextos seguros (`localhost` sí se considera seguro).
-
 ## Sistema de diseño
 
 - **Color:** noir cálido (`#0a0a0b`), papel (`#f4efe6`) y bermellón (`#ff6b3d`).
